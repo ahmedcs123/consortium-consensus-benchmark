@@ -1,0 +1,8 @@
+H,statement,verdict,evidence
+H1,Besu QBFT capacity falls with N more steeply than Fabric (equal CPU budget),supported,"Besu capacity 20 -> 5 tx/s from N=4 to N=10 in all three profiles (-75%); Raft 0% (W0, W1), -50% (W2); SmartBFT 0% (W0, W2), -33% (W1)"
+H2,Raft capacity >= SmartBFT and lower median latency at every N and W,partly supported,capacity Raft >= SmartBFT in 9/9 cells; latency comparison confounded by different operating rates (each arm at 70% of its own capacity); see 1b_dunn_cliff.csv
+H3,"WAN raises latency on all arms, relatively more for BFT protocols than Raft",not supported as stated,"W2/W0 p50 ratio: Raft 3.7-4.9, SmartBFT 3.4-4.4, Besu 1.3-1.7; Besu is least network-sensitive (CPU-bound); Fabric rates differ across W"
+H4,After a non-leader crash Fabric returns to baseline (TTR <= 15 s); Besu does not,supported,"S1 KM median TTR: Raft 0-2 s, SmartBFT 2-7 s, all 60 Fabric runs recovered; Besu 26/30 runs censored (no recovery), outage 12 s"
+H5,After a leader crash Raft recovers faster than SmartBFT,supported,"S2 KM median TTR Raft 5-6 s vs SmartBFT 29-34 s at N=4,7,10; log-rank Holm p < 0.001 (2_ttr_logrank.csv)"
+H6,Isolating a non-leader SmartBFT orderer stalls commits longer than crashing it,supported,"median outage S3 42.5-47 s vs S1 1-2.5 s; Cliff delta = 1.0, Holm p = 0.0002 at each N"
+H7,"Membership changes take effect within 15 s on every arm; Raft join produces client-visible failures, BFT arms do not",mostly supported,"median reconfiguration 3.9-8.9 s; one Besu N=7 join took 21.0 s (max); Raft join failed 22-67 tx in every run, SmartBFT and Besu 0"

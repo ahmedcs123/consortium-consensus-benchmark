@@ -1,0 +1,71 @@
+{
+  "network": "bft-4",
+  "consensus": "bft",
+  "n": 4,
+  "spare": "orderer5.orderer.edu",
+  "computedAgainst": "genesis config (version 0)",
+  "updates": {
+    "add-orderer5.tx": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer1.tx": {
+      "members": [
+        2,
+        3,
+        4
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer2.tx": {
+      "members": [
+        1,
+        3,
+        4
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer3.tx": {
+      "members": [
+        1,
+        2,
+        4
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer4.tx": {
+      "members": [
+        1,
+        2,
+        3
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    }
+  }
+}

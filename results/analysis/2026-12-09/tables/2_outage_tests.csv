@@ -1,0 +1,37 @@
+N,S,test,H_or_cliffs_delta,p,p_holm_family
+4,S1,KW outage,22.266054827175225,1.4621355191409948e-05,5.848542076563979e-05
+4,S1,Dunn-Holm outage besu-qbft vs fabric-bft,1.0,0.0017619757813665713,
+4,S1,Dunn-Holm outage besu-qbft vs fabric-raft,1.0,1.521793545845973e-05,
+4,S1,Dunn-Holm outage fabric-bft vs fabric-raft,0.47,0.21655123573526214,
+4,S2,KW outage,26.51428571428572,1.7478172099898748e-06,1.3982537679918998e-05
+4,S2,Dunn-Holm outage besu-qbft vs fabric-bft,-1.0,0.020071143689911208,
+4,S2,Dunn-Holm outage besu-qbft vs fabric-raft,1.0,0.020071143689911208,
+4,S2,Dunn-Holm outage fabric-bft vs fabric-raft,1.0,7.847892834853991e-07,
+4,S3,KW outage,23.08690992018245,9.699318233888148e-06,4.849659116944074e-05
+4,S3,Dunn-Holm outage besu-qbft vs fabric-bft,-1.0,4.852250840880699e-06,
+4,S3,Dunn-Holm outage besu-qbft vs fabric-raft,-0.8,0.03176627803869186,
+4,S3,Dunn-Holm outage fabric-bft vs fabric-raft,0.93,0.016154965922883933,
+7,S1,KW outage,21.657069471624272,1.9825635493249272e-05,5.9476906479747816e-05
+7,S1,Dunn-Holm outage besu-qbft vs fabric-bft,1.0,0.0004505048669022744,
+7,S1,Dunn-Holm outage besu-qbft vs fabric-raft,1.0,5.090248197421952e-05,
+7,S1,Dunn-Holm outage fabric-bft vs fabric-raft,0.23,0.5401460835394986,
+7,S2,KW outage,26.75276752767528,1.551351977236946e-06,1.3962167795132514e-05
+7,S2,Dunn-Holm outage besu-qbft vs fabric-bft,-1.0,0.019410718262114546,
+7,S2,Dunn-Holm outage besu-qbft vs fabric-raft,1.0,0.019410718262114546,
+7,S2,Dunn-Holm outage fabric-bft vs fabric-raft,1.0,6.936610210339196e-07,
+7,S3,KW outage,26.20876638047899,2.036285607788813e-06,1.3982537679918998e-05
+7,S3,Dunn-Holm outage besu-qbft vs fabric-bft,-1.0,0.02095100972231668,
+7,S3,Dunn-Holm outage besu-qbft vs fabric-raft,1.0,0.02095100972231668,
+7,S3,Dunn-Holm outage fabric-bft vs fabric-raft,1.0,9.192849008179356e-07,
+10,S1,KW outage,17.356385932438684,0.00017025845256310077,0.00017025845256310077
+10,S1,Dunn-Holm outage besu-qbft vs fabric-bft,1.0,0.003600373627818039,
+10,S1,Dunn-Holm outage besu-qbft vs fabric-raft,0.82,0.00023419208620084663,
+10,S1,Dunn-Holm outage fabric-bft vs fabric-raft,0.41,0.40715618209430926,
+10,S2,KW outage,26.459854014598545,1.7960387595080789e-06,1.3982537679918998e-05
+10,S2,Dunn-Holm outage besu-qbft vs fabric-bft,-1.0,0.02022508231938178,
+10,S2,Dunn-Holm outage besu-qbft vs fabric-raft,1.0,0.02022508231938178,
+10,S2,Dunn-Holm outage fabric-bft vs fabric-raft,1.0,8.072170790449147e-07,
+10,S3,KW outage,19.611864406779674,5.51236230392072e-05,0.0001102472460784144
+10,S3,Dunn-Holm outage besu-qbft vs fabric-bft,-0.18,0.6471242237481492,
+10,S3,Dunn-Holm outage besu-qbft vs fabric-raft,1.0,0.000672108892987633,
+10,S3,Dunn-Holm outage fabric-bft vs fabric-raft,1.0,0.0001579406066770409,

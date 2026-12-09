@@ -1,0 +1,1172 @@
+{
+ "name": "3-membership-b01",
+ "note": "Phase 3: membership S4 (join) / S5 (leave) under W1, N = 4 and 7, at 70 % of the W1 capacity, 10 runs per cell, randomised.",
+ "generated": "2026-12-07T19:58:53.705Z",
+ "generator": {
+  "phase": "membership",
+  "reps": 10,
+  "seed": 20261201,
+  "hours": 10
+ },
+ "estimatedHours": 9.9,
+ "defaults": {
+  "warmup": 60,
+  "duration": 120,
+  "drain": 60,
+  "injectAfter": 30,
+  "seed": 1,
+  "autoRepeat": 2
+ },
+ "runs": [
+  {
+   "id": "m3-fabric-bft-4-W1-S4-k01",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 1
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S4-k05",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 7,
+   "seed": 5
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S4-k06",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 6
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S4-k07",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 7
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S5-k01",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 7,
+   "seed": 1
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S5-k08",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 7,
+   "seed": 8
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S4-k08",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 14,
+   "seed": 8
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S4-k09",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 9
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S4-k04",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 14,
+   "seed": 4
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S5-k06",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 6
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S4-k08",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 8
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S5-k04",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 4
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S5-k01",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 1
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S5-k09",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 14,
+   "seed": 9
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S4-k02",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 14,
+   "seed": 2
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S5-k09",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 9
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S4-k03",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 3
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S4-k03",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 3
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S4-k06",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 6
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S5-k03",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 14,
+   "seed": 3
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S5-k06",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 7,
+   "seed": 6
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S4-k10",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 10
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S5-k06",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 14,
+   "seed": 6
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S5-k05",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 5
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S4-k03",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 3
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S4-k09",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 14,
+   "seed": 9
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S4-k05",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 5
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S4-k10",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 10
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S4-k06",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 14,
+   "seed": 6
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S5-k07",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 14,
+   "seed": 7
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S5-k01",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 1
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S4-k08",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 8
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S5-k05",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 5
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S5-k07",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 7
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S5-k04",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 4
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S4-k01",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 7,
+   "seed": 1
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S5-k10",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 10
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S4-k09",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 9
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S5-k03",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 3
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S5-k06",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 6
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S5-k04",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 14,
+   "seed": 4
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S4-k07",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 7
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S4-k10",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 14,
+   "seed": 10
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S4-k07",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 7,
+   "seed": 7
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S4-k10",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 10
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S5-k08",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 8
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S5-k10",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 7,
+   "seed": 10
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S4-k02",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 2
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S4-k04",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 4
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S4-k07",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 7
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S5-k01",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 1
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S5-k05",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 7,
+   "seed": 5
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S5-k04",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 7,
+   "seed": 4
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S5-k07",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 7,
+   "seed": 7
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S5-k01",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 14,
+   "seed": 1
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S5-k03",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 3
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S5-k08",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 14,
+   "seed": 8
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S4-k02",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 7,
+   "seed": 2
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S4-k10",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 7,
+   "seed": 10
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S5-k09",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 9
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S4-k01",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 1
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S4-k02",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 2
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S5-k03",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 7,
+   "seed": 3
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S5-k03",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 3
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S4-k05",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 5
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S5-k08",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 8
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S4-k05",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 14,
+   "seed": 5
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S4-k07",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 14,
+   "seed": 7
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S5-k05",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 5
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S5-k09",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 9
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S5-k10",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 14,
+   "seed": 10
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S5-k05",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 14,
+   "seed": 5
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S5-k02",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 2
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S4-k02",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 2
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S4-k06",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 6
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S5-k02",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 2
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S4-k04",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 4
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S5-k03",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 3
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S4-k04",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 7,
+   "seed": 4
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S5-k10",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 10
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S4-k08",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 8
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S4-k08",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 7,
+   "seed": 8
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S5-k06",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 6
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S5-k02",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 7,
+   "seed": 2
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S5-k07",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 7
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S5-k09",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 7,
+   "seed": 9
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S5-k01",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 1
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S4-k07",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 7
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S5-k02",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 14,
+   "seed": 2
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S4-k01",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 14,
+   "seed": 1
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S5-k05",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 5
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S5-k04",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 4
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S5-k09",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 9
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S4-k08",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 8
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S5-k10",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 10
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S4-k10",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 10
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S4-k03",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 3
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S5-k07",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 7
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S4-k09",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 7,
+   "seed": 9
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S5-k07",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 7
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S4-k03",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 7,
+   "seed": 3
+  },
+  {
+   "id": "m3-besu-qbft-4-W1-S4-k03",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 14,
+   "seed": 3
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S4-k09",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 9
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S5-k08",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 8
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S5-k02",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 2
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S5-k02",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 2
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S4-k04",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 4
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S4-k04",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 4
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S4-k09",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 9
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S5-k08",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 8
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S5-k10",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 21,
+   "seed": 10
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S4-k02",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 2
+  },
+  {
+   "id": "m3-besu-qbft-7-W1-S4-k06",
+   "platform": "besu",
+   "consensus": "qbft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 7,
+   "seed": 6
+  },
+  {
+   "id": "m3-fabric-bft-4-W1-S4-k05",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 5
+  },
+  {
+   "id": "m3-fabric-raft-4-W1-S5-k06",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 4,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 6
+  }
+ ]
+}

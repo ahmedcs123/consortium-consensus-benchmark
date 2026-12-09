@@ -1,0 +1,10 @@
+{
+  "name": "pilot-3b-besu-faults",
+  "note": "Repeat of the three Besu runs of pilot-3 after fixing client failover (an aborted request was taken as an RPC rejection, so 1/4 of transactions - those for the dead endpoint - failed and left nonce gaps). Not part of the data.",
+  "defaults": { "warmup": 60, "duration": 120, "drain": 60, "net": "W0", "seed": 1, "rate": 20, "injectAfter": 30, "partitionS": 60 },
+  "runs": [
+    { "id": "p3b-besu-qbft4-S1", "platform": "besu", "consensus": "qbft", "n": 4, "scenario": "S1" },
+    { "id": "p3b-besu-qbft4-S2", "platform": "besu", "consensus": "qbft", "n": 4, "scenario": "S2" },
+    { "id": "p3b-besu-qbft4-S3", "platform": "besu", "consensus": "qbft", "n": 4, "scenario": "S3" }
+  ]
+}

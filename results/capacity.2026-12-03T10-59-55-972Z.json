@@ -1,0 +1,1230 @@
+{
+ "generated": "2026-12-02T10:42:48.661Z",
+ "rule": "highest ladder rate with checks.capacityOk AND p95 <= 2 x p95 at the lowest rate of the cell, all lower rates also (deviation D1); capacityStabilityOnly = v1.0 rule",
+ "cells": {
+  "besu-qbft-10-W1": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.788,
+     "tps": 5,
+     "p50": 1366,
+     "p95": 2085.6,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-10-W1-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.158,
+     "tps": 10,
+     "p50": 8136,
+     "p95": 30279.9,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-10-W1-r10",
+     "withinLatencyBound": false
+    },
+    {
+     "rate": 20,
+     "capacityOk": false,
+     "successRatio": 0.3611,
+     "trendRatio": 0.405,
+     "tps": 7.22,
+     "p50": 52529,
+     "p95": 103338.4,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-10-W1-r20",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 10,
+   "p95BoundMs": 4171.2,
+   "capacity": 5,
+   "firstBeyond": 10,
+   "note": "",
+   "clientWarning": false
+  },
+  "besu-qbft-4-W1": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 1.011,
+     "tps": 5,
+     "p50": 724,
+     "p95": 1226.1,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-4-W1-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.97,
+     "tps": 10,
+     "p50": 858,
+     "p95": 1321.1,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-4-W1-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.754,
+     "tps": 20,
+     "p50": 1376.5,
+     "p95": 2081.2,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-4-W1-r20",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 30,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.412,
+     "tps": 30,
+     "p50": 23237,
+     "p95": 65910.2,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-4-W1-r30",
+     "withinLatencyBound": false
+    },
+    {
+     "rate": 40,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.607,
+     "tps": 40,
+     "p50": 36019,
+     "p95": 78511.2,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-4-W1-r40",
+     "withinLatencyBound": false
+    },
+    {
+     "rate": 60,
+     "capacityOk": false,
+     "successRatio": 0.2415,
+     "trendRatio": 0.389,
+     "tps": 14.49,
+     "p50": 55673,
+     "p95": 102415.9,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-4-W1-r60",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 40,
+   "p95BoundMs": 2452.2,
+   "capacity": 20,
+   "firstBeyond": 30,
+   "note": "",
+   "clientWarning": false
+  },
+  "besu-qbft-7-W0": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 1.015,
+     "tps": 5,
+     "p50": 1037.5,
+     "p95": 1731,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-7-W0-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.991,
+     "tps": 10,
+     "p50": 2453,
+     "p95": 6020.4,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-7-W0-r10",
+     "withinLatencyBound": false
+    },
+    {
+     "rate": 20,
+     "capacityOk": false,
+     "successRatio": 0.8306,
+     "trendRatio": 0.485,
+     "tps": 16.61,
+     "p50": 48065,
+     "p95": 92696.7,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-7-W0-r20",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 10,
+   "p95BoundMs": 3462,
+   "capacity": 5,
+   "firstBeyond": 10,
+   "note": "",
+   "clientWarning": false
+  },
+  "besu-qbft-7-W1": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.84,
+     "tps": 5,
+     "p50": 1053,
+     "p95": 1543.7,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-7-W1-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.697,
+     "tps": 10,
+     "p50": 2271,
+     "p95": 4406.7,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-7-W1-r10",
+     "withinLatencyBound": false
+    },
+    {
+     "rate": 20,
+     "capacityOk": false,
+     "successRatio": 0.8789,
+     "trendRatio": 0.486,
+     "tps": 17.58,
+     "p50": 48947,
+     "p95": 91129.6,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-7-W1-r20",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 10,
+   "p95BoundMs": 3087.4,
+   "capacity": 5,
+   "firstBeyond": 10,
+   "note": "",
+   "clientWarning": false
+  },
+  "besu-qbft-7-W2": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.869,
+     "tps": 5,
+     "p50": 1392.5,
+     "p95": 1960.2,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-7-W2-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.717,
+     "tps": 10,
+     "p50": 1851.5,
+     "p95": 2707.9,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-7-W2-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": false,
+     "successRatio": 0.8278,
+     "trendRatio": 0.477,
+     "tps": 16.56,
+     "p50": 47639,
+     "p95": 89829,
+     "clientOk": true,
+     "id": "m1a-besu-qbft-7-W2-r20",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 10,
+   "p95BoundMs": 3920.4,
+   "capacity": 10,
+   "firstBeyond": 20,
+   "note": "",
+   "clientWarning": false
+  },
+  "fabric-bft-10-W0": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.988,
+     "tps": 5,
+     "p50": 746,
+     "p95": 1228,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-10-W0-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.893,
+     "tps": 10,
+     "p50": 975,
+     "p95": 1644.5,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-10-W0-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": false,
+     "successRatio": 1,
+     "trendRatio": 1.373,
+     "tps": 20,
+     "p50": 1025,
+     "p95": 1905.4,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-10-W0-r20",
+     "withinLatencyBound": true
+    }
+   ],
+   "capacityStabilityOnly": 10,
+   "p95BoundMs": 2456,
+   "capacity": 10,
+   "firstBeyond": 20,
+   "note": "",
+   "clientWarning": false
+  },
+  "fabric-bft-10-W1": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.949,
+     "tps": 5,
+     "p50": 1150.5,
+     "p95": 1715,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-10-W1-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.966,
+     "tps": 10,
+     "p50": 1348.5,
+     "p95": 1920.1,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-10-W1-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.97,
+     "tps": 20,
+     "p50": 1724.5,
+     "p95": 2371.1,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-10-W1-r20",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 30,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 1.025,
+     "tps": 30,
+     "p50": 2354.5,
+     "p95": 3160.1,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-10-W1-r30",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 40,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.727,
+     "tps": 40,
+     "p50": 5647,
+     "p95": 8222.1,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-10-W1-r40",
+     "withinLatencyBound": false
+    },
+    {
+     "rate": 60,
+     "capacityOk": false,
+     "successRatio": 0.7848,
+     "trendRatio": 0.961,
+     "tps": 47.09,
+     "p50": 27767,
+     "p95": 43890.4,
+     "clientOk": false,
+     "id": "m1a-fabric-bft-10-W1-r60",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 40,
+   "p95BoundMs": 3430,
+   "capacity": 30,
+   "firstBeyond": 40,
+   "note": "",
+   "clientWarning": true
+  },
+  "fabric-bft-10-W2": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.958,
+     "tps": 5,
+     "p50": 3208.5,
+     "p95": 4073.5,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-10-W2-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.923,
+     "tps": 10,
+     "p50": 4755.5,
+     "p95": 6281.8,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-10-W2-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": false,
+     "successRatio": 1,
+     "trendRatio": 1.24,
+     "tps": 20,
+     "p50": 10986.5,
+     "p95": 14776.2,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-10-W2-r20",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 10,
+   "p95BoundMs": 8147,
+   "capacity": 10,
+   "firstBeyond": 20,
+   "note": "",
+   "clientWarning": false
+  },
+  "fabric-bft-4-W0": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.992,
+     "tps": 5,
+     "p50": 656,
+     "p95": 1121.6,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W0-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.99,
+     "tps": 10,
+     "p50": 691,
+     "p95": 1149,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W0-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.993,
+     "tps": 20,
+     "p50": 741,
+     "p95": 1233,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W0-r20",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 30,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.994,
+     "tps": 30,
+     "p50": 915,
+     "p95": 1459.2,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W0-r30",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 40,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.974,
+     "tps": 40,
+     "p50": 1018.5,
+     "p95": 1562,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W0-r40",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 60,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 1.044,
+     "tps": 60,
+     "p50": 2394,
+     "p95": 4382.2,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W0-r60",
+     "withinLatencyBound": false
+    },
+    {
+     "rate": 80,
+     "capacityOk": false,
+     "successRatio": 0.8482,
+     "trendRatio": 0.985,
+     "tps": 67.86,
+     "p50": 13778,
+     "p95": 16167.7,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W0-r80",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 60,
+   "p95BoundMs": 2243.2,
+   "capacity": 40,
+   "firstBeyond": 60,
+   "note": "",
+   "clientWarning": false
+  },
+  "fabric-bft-4-W1": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 1.014,
+     "tps": 5,
+     "p50": 1095,
+     "p95": 1605.6,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W1-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.953,
+     "tps": 10,
+     "p50": 1293,
+     "p95": 1791.1,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W1-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 1.036,
+     "tps": 20,
+     "p50": 1523,
+     "p95": 2112.1,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W1-r20",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 30,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 1.095,
+     "tps": 30,
+     "p50": 2076.5,
+     "p95": 2922.2,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W1-r30",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 40,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.672,
+     "tps": 40,
+     "p50": 3154.5,
+     "p95": 5592.5,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W1-r40",
+     "withinLatencyBound": false
+    },
+    {
+     "rate": 60,
+     "capacityOk": false,
+     "successRatio": 0.9178,
+     "trendRatio": 1.002,
+     "tps": 55.07,
+     "p50": 12554,
+     "p95": 20117,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W1-r60",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 40,
+   "p95BoundMs": 3211.2,
+   "capacity": 30,
+   "firstBeyond": 40,
+   "note": "",
+   "clientWarning": false
+  },
+  "fabric-bft-4-W2": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.944,
+     "tps": 5,
+     "p50": 3079,
+     "p95": 3965.8,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W2-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.958,
+     "tps": 10,
+     "p50": 4279.5,
+     "p95": 5378.1,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W2-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": false,
+     "successRatio": 1,
+     "trendRatio": 1.306,
+     "tps": 20,
+     "p50": 10358,
+     "p95": 14604.6,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-4-W2-r20",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 10,
+   "p95BoundMs": 7931.6,
+   "capacity": 10,
+   "firstBeyond": 20,
+   "note": "",
+   "clientWarning": false
+  },
+  "fabric-bft-7-W1": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.993,
+     "tps": 5,
+     "p50": 1122,
+     "p95": 1644.5,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-7-W1-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.946,
+     "tps": 10,
+     "p50": 1331,
+     "p95": 1899.1,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-7-W1-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 1.021,
+     "tps": 20,
+     "p50": 1634,
+     "p95": 2243,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-7-W1-r20",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 30,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.893,
+     "tps": 30,
+     "p50": 2149.5,
+     "p95": 2892.2,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-7-W1-r30",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 40,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.702,
+     "tps": 40,
+     "p50": 4099,
+     "p95": 6200.2,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-7-W1-r40",
+     "withinLatencyBound": false
+    },
+    {
+     "rate": 60,
+     "capacityOk": false,
+     "successRatio": 0.7402,
+     "trendRatio": 0.942,
+     "tps": 44.41,
+     "p50": 20065,
+     "p95": 26384.6,
+     "clientOk": false,
+     "id": "m1a-fabric-bft-7-W1-r60",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 40,
+   "p95BoundMs": 3289,
+   "capacity": 30,
+   "firstBeyond": 40,
+   "note": "",
+   "clientWarning": true
+  },
+  "fabric-bft-7-W2": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.989,
+     "tps": 5,
+     "p50": 3217.5,
+     "p95": 4093.7,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-7-W2-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.992,
+     "tps": 10,
+     "p50": 4453.5,
+     "p95": 5674,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-7-W2-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.861,
+     "tps": 20,
+     "p50": 10210,
+     "p95": 13797.4,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-7-W2-r20",
+     "withinLatencyBound": false
+    },
+    {
+     "rate": 30,
+     "capacityOk": false,
+     "successRatio": 0.4881,
+     "trendRatio": null,
+     "tps": 14.64,
+     "p50": 58777,
+     "p95": 72564.2,
+     "clientOk": true,
+     "id": "m1a-fabric-bft-7-W2-r30",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 20,
+   "p95BoundMs": 8187.4,
+   "capacity": 10,
+   "firstBeyond": 20,
+   "note": "",
+   "clientWarning": false
+  },
+  "fabric-raft-10-W0": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.997,
+     "tps": 5,
+     "p50": 705,
+     "p95": 1115.6,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-10-W0-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.995,
+     "tps": 10,
+     "p50": 655,
+     "p95": 1149,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-10-W0-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.988,
+     "tps": 20,
+     "p50": 681,
+     "p95": 1161,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-10-W0-r20",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 30,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.983,
+     "tps": 30,
+     "p50": 741,
+     "p95": 1206,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-10-W0-r30",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 40,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.957,
+     "tps": 40,
+     "p50": 796.5,
+     "p95": 1262,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-10-W0-r40",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 60,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 1.052,
+     "tps": 60,
+     "p50": 1141,
+     "p95": 1795,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-10-W0-r60",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 80,
+     "capacityOk": false,
+     "successRatio": 0.8694,
+     "trendRatio": 0.956,
+     "tps": 69.56,
+     "p50": 13624.5,
+     "p95": 15336.2,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-10-W0-r80",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 60,
+   "p95BoundMs": 2231.2,
+   "capacity": 60,
+   "firstBeyond": 80,
+   "note": "",
+   "clientWarning": false
+  },
+  "fabric-raft-10-W1": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.988,
+     "tps": 5,
+     "p50": 1109,
+     "p95": 1565.9,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-10-W1-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.994,
+     "tps": 10,
+     "p50": 1147.5,
+     "p95": 1616.1,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-10-W1-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.975,
+     "tps": 20,
+     "p50": 1342,
+     "p95": 1817,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-10-W1-r20",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 30,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 1.004,
+     "tps": 30,
+     "p50": 1544.5,
+     "p95": 2039,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-10-W1-r30",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 40,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.972,
+     "tps": 40,
+     "p50": 1808,
+     "p95": 2315,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-10-W1-r40",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 60,
+     "capacityOk": false,
+     "successRatio": 1,
+     "trendRatio": 1.776,
+     "tps": 60,
+     "p50": 3172,
+     "p95": 7888.2,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-10-W1-r60",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 40,
+   "p95BoundMs": 3131.8,
+   "capacity": 40,
+   "firstBeyond": 60,
+   "note": "",
+   "clientWarning": false
+  },
+  "fabric-raft-4-W1": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.995,
+     "tps": 5,
+     "p50": 1101,
+     "p95": 1589.6,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-4-W1-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.992,
+     "tps": 10,
+     "p50": 1144.5,
+     "p95": 1621.1,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-4-W1-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 1.025,
+     "tps": 20,
+     "p50": 1344.5,
+     "p95": 1826.1,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-4-W1-r20",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 30,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.998,
+     "tps": 30,
+     "p50": 1605,
+     "p95": 2135.1,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-4-W1-r30",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 40,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.981,
+     "tps": 40,
+     "p50": 1751.5,
+     "p95": 2287,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-4-W1-r40",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 60,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.718,
+     "tps": 60,
+     "p50": 2788,
+     "p95": 4521.2,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-4-W1-r60",
+     "withinLatencyBound": false
+    },
+    {
+     "rate": 80,
+     "capacityOk": false,
+     "successRatio": 0.7974,
+     "trendRatio": 1.01,
+     "tps": 63.79,
+     "p50": 14762,
+     "p95": 18893,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-4-W1-r80",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 60,
+   "p95BoundMs": 3179.2,
+   "capacity": 40,
+   "firstBeyond": 60,
+   "note": "",
+   "clientWarning": false
+  },
+  "fabric-raft-7-W1": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 1.023,
+     "tps": 5,
+     "p50": 1110,
+     "p95": 1583.2,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-7-W1-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 1.021,
+     "tps": 10,
+     "p50": 1136.5,
+     "p95": 1593.1,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-7-W1-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.998,
+     "tps": 20,
+     "p50": 1307.5,
+     "p95": 1772.1,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-7-W1-r20",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 30,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.961,
+     "tps": 30,
+     "p50": 1638,
+     "p95": 2215.1,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-7-W1-r30",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 40,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.987,
+     "tps": 40,
+     "p50": 1922.5,
+     "p95": 2455.1,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-7-W1-r40",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 60,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.543,
+     "tps": 60,
+     "p50": 3527,
+     "p95": 9500.2,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-7-W1-r60",
+     "withinLatencyBound": false
+    },
+    {
+     "rate": 80,
+     "capacityOk": false,
+     "successRatio": 0.5361,
+     "trendRatio": 0.674,
+     "tps": 42.89,
+     "p50": 20115,
+     "p95": 26879.2,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-7-W1-r80",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 60,
+   "p95BoundMs": 3166.4,
+   "capacity": 40,
+   "firstBeyond": 60,
+   "note": "",
+   "clientWarning": false
+  },
+  "fabric-raft-7-W2": {
+   "runs": [
+    {
+     "rate": 5,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.952,
+     "tps": 5,
+     "p50": 2724,
+     "p95": 3389.6,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-7-W2-r5",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 10,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 0.971,
+     "tps": 10,
+     "p50": 3416,
+     "p95": 4422.8,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-7-W2-r10",
+     "withinLatencyBound": true
+    },
+    {
+     "rate": 20,
+     "capacityOk": true,
+     "successRatio": 1,
+     "trendRatio": 1.029,
+     "tps": 20,
+     "p50": 5482,
+     "p95": 7804,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-7-W2-r20",
+     "withinLatencyBound": false
+    },
+    {
+     "rate": 30,
+     "capacityOk": false,
+     "successRatio": 0.1337,
+     "trendRatio": null,
+     "tps": 4.01,
+     "p50": 97361,
+     "p95": 107093,
+     "clientOk": true,
+     "id": "m1a-fabric-raft-7-W2-r30",
+     "withinLatencyBound": false
+    }
+   ],
+   "capacityStabilityOnly": 20,
+   "p95BoundMs": 6779.2,
+   "capacity": 10,
+   "firstBeyond": 20,
+   "note": "",
+   "clientWarning": false
+  }
+ }
+}

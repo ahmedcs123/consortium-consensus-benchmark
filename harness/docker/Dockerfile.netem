@@ -1,0 +1,6 @@
+# Helper image with only the tc tool (same as the exam study's netem image). It is run as
+#   docker run --rm --net container:<node> --cap-add NET_ADMIN ccb/netem:1.0 tc qdisc ...
+# to add a netem qdisc inside a node container's network namespace (egress of eth0).
+# Build once from the repo root:  docker build -f harness/docker/Dockerfile.netem -t ccb/netem:1.0 harness/docker
+FROM alpine:3.20
+RUN apk add --no-cache iproute2

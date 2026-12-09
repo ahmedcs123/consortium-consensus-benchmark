@@ -1,0 +1,131 @@
+{
+  "network": "bft-7",
+  "consensus": "bft",
+  "n": 7,
+  "spare": "orderer8.orderer.edu",
+  "computedAgainst": "genesis config (version 0)",
+  "updates": {
+    "add-orderer8.tx": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer1.tx": {
+      "members": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer2.tx": {
+      "members": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer3.tx": {
+      "members": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer4.tx": {
+      "members": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer5.tx": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer6.tx": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer7.tx": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+ "name": "3-membership-b02",
+ "note": "Phase 3: membership S4 (join) / S5 (leave) under W1, N = 4 and 7, at 70 % of the W1 capacity, 10 runs per cell, randomised.",
+ "generated": "2026-12-07T19:58:53.723Z",
+ "generator": {
+  "phase": "membership",
+  "reps": 10,
+  "seed": 20261201,
+  "hours": 10
+ },
+ "estimatedHours": 0.4,
+ "defaults": {
+  "warmup": 60,
+  "duration": 120,
+  "drain": 60,
+  "injectAfter": 30,
+  "seed": 1,
+  "autoRepeat": 2
+ },
+ "runs": [
+  {
+   "id": "m3-fabric-raft-7-W1-S5-k04",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S5",
+   "rate": 28,
+   "seed": 4
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S4-k06",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 6
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S4-k01",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 1
+  },
+  {
+   "id": "m3-fabric-bft-7-W1-S4-k01",
+   "platform": "fabric",
+   "consensus": "bft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 21,
+   "seed": 1
+  },
+  {
+   "id": "m3-fabric-raft-7-W1-S4-k05",
+   "platform": "fabric",
+   "consensus": "raft",
+   "n": 7,
+   "net": "W1",
+   "scenario": "S4",
+   "rate": 28,
+   "seed": 5
+  }
+ ]
+}

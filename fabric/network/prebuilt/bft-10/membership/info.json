@@ -1,0 +1,209 @@
+{
+  "network": "bft-10",
+  "consensus": "bft",
+  "n": 10,
+  "spare": "orderer11.orderer.edu",
+  "computedAgainst": "genesis config (version 0)",
+  "updates": {
+    "add-orderer11.tx": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer1.tx": {
+      "members": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer2.tx": {
+      "members": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer3.tx": {
+      "members": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer4.tx": {
+      "members": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer5.tx": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer6.tx": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer7.tx": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer8.tx": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer9.tx": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    },
+    "remove-orderer10.tx": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "changes": [
+        "Orderer/values/Orderers",
+        "Orderer/policies/BlockValidation",
+        "Orderer/OrdererOrg/values/Endpoints"
+      ]
+    }
+  }
+}

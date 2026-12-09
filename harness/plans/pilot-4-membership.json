@@ -1,0 +1,13 @@
+{
+  "name": "pilot-4-membership",
+  "note": "Pilot of membership changes at N=4, 20 tx/s, W0. S4: a university joins (spare node started before the load; at measureStart + 30 s the consortium admits it: Fabric channel config update adding the orderer as consenter + join with the new config block; Besu QBFT validator vote). S5: a university leaves (config update / vote removing a non-leader node, then the node is stopped). Not part of the data.",
+  "defaults": { "warmup": 60, "duration": 120, "drain": 60, "net": "W0", "seed": 1, "rate": 20, "injectAfter": 30 },
+  "runs": [
+    { "id": "p4-fabric-bft4-S4", "platform": "fabric", "consensus": "bft", "n": 4, "scenario": "S4" },
+    { "id": "p4-fabric-bft4-S5", "platform": "fabric", "consensus": "bft", "n": 4, "scenario": "S5" },
+    { "id": "p4-fabric-raft4-S4", "platform": "fabric", "consensus": "raft", "n": 4, "scenario": "S4" },
+    { "id": "p4-fabric-raft4-S5", "platform": "fabric", "consensus": "raft", "n": 4, "scenario": "S5" },
+    { "id": "p4-besu-qbft4-S4", "platform": "besu", "consensus": "qbft", "n": 4, "scenario": "S4" },
+    { "id": "p4-besu-qbft4-S5", "platform": "besu", "consensus": "qbft", "n": 4, "scenario": "S5" }
+  ]
+}

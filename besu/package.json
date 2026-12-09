@@ -1,0 +1,10 @@
+{
+  "name": "ccb-besu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Besu QBFT arm of the consortium consensus benchmark",
+  "dependencies": {
+    "ethers": "6.13.4"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "pilot-3c-besu-S2",
+  "note": "Repeat of p3b-besu-qbft4-S2: that run was already degraded before the fault (median latency 24-50 s, half the blocks of the other runs), so its outage/TTR are not usable. Two repetitions to see whether the bad baseline recurs. Not part of the data.",
+  "defaults": { "warmup": 60, "duration": 120, "drain": 60, "net": "W0", "seed": 1, "rate": 20, "injectAfter": 30, "partitionS": 60 },
+  "runs": [
+    { "id": "p3c-besu-qbft4-S2-r1", "platform": "besu", "consensus": "qbft", "n": 4, "scenario": "S2" },
+    { "id": "p3c-besu-qbft4-S2-r2", "platform": "besu", "consensus": "qbft", "n": 4, "scenario": "S2", "seed": 2 }
+  ]
+}

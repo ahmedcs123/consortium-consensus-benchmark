@@ -1,0 +1,14 @@
+{
+  "name": "pilot-3-faults",
+  "note": "Pilot of fault injection at N=4, 20 tx/s, W0: S1 crash of a non-leader consensus node, S2 crash of the leader (QBFT: the next proposer), S3 isolation of f = 1 non-leader node for 60 s. Fault at measureStart + 30 s; 120 s measured. Not part of the data.",
+  "defaults": { "warmup": 60, "duration": 120, "drain": 60, "net": "W0", "seed": 1, "rate": 20, "injectAfter": 30, "partitionS": 60 },
+  "runs": [
+    { "id": "p3-fabric-bft4-S1", "platform": "fabric", "consensus": "bft", "n": 4, "scenario": "S1" },
+    { "id": "p3-fabric-bft4-S2", "platform": "fabric", "consensus": "bft", "n": 4, "scenario": "S2" },
+    { "id": "p3-fabric-bft4-S3", "platform": "fabric", "consensus": "bft", "n": 4, "scenario": "S3" },
+    { "id": "p3-fabric-raft4-S2", "platform": "fabric", "consensus": "raft", "n": 4, "scenario": "S2" },
+    { "id": "p3-besu-qbft4-S1", "platform": "besu", "consensus": "qbft", "n": 4, "scenario": "S1" },
+    { "id": "p3-besu-qbft4-S2", "platform": "besu", "consensus": "qbft", "n": 4, "scenario": "S2" },
+    { "id": "p3-besu-qbft4-S3", "platform": "besu", "consensus": "qbft", "n": 4, "scenario": "S3" }
+  ]
+}

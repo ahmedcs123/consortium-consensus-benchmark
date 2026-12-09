@@ -1,0 +1,11 @@
+node_modules/
+fabric/network/generated/
+besu/node_modules/
+besu/network/
+fabric/network/_gentest/
+
+# not for git
+results/raw/
+*.tgz
+fabric/network/prebuilt/*/crypto/
+fabric/network/prebuilt/*/genesis.block

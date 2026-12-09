@@ -1,0 +1,11 @@
+{
+  "name": "pilot-2",
+  "note": "Pilot of the scheduler: N=10 CPU headroom under the equal-budget rule (B(10) = 6.5 CPUs) and one netem check. Not part of the data.",
+  "defaults": { "warmup": 60, "duration": 60, "drain": 60, "net": "W0", "seed": 1 },
+  "runs": [
+    { "id": "p2-besu-qbft10-r20-W0", "platform": "besu", "consensus": "qbft", "n": 10, "rate": 20 },
+    { "id": "p2-fabric-bft10-r20-W0", "platform": "fabric", "consensus": "bft", "n": 10, "rate": 20 },
+    { "id": "p2-fabric-raft10-r20-W0", "platform": "fabric", "consensus": "raft", "n": 10, "rate": 20 },
+    { "id": "p2-fabric-bft4-r20-W1", "platform": "fabric", "consensus": "bft", "n": 4, "rate": 20, "net": "W1" }
+  ]
+}

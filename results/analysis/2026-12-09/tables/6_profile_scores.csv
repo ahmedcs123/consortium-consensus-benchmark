@@ -1,0 +1,10 @@
+N,profile,besu-qbft,fabric-raft,fabric-bft
+4,Balanced,0.33,0.79,0.66
+4,High volume,0.1,0.94,0.67
+4,Resilience,0.4,0.75,0.66
+7,Balanced,0.24,0.83,0.7
+7,High volume,0.07,0.95,0.76
+7,Resilience,0.29,0.8,0.69
+10,Balanced,0.22,0.83,0.68
+10,High volume,0.06,0.95,0.69
+10,Resilience,0.26,0.8,0.67

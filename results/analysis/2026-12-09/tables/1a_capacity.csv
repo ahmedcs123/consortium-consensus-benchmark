@@ -1,0 +1,28 @@
+arm,N,W,capacity,capacity_stability_only,sweeps
+besu-qbft,4,W0,20,40,
+besu-qbft,7,W0,5,10,"[5, 5, 10]"
+besu-qbft,10,W0,5,10,
+besu-qbft,4,W1,20,40,
+besu-qbft,7,W1,10,10,"[5, 10, 10]"
+besu-qbft,10,W1,5,10,
+besu-qbft,4,W2,20,40,
+besu-qbft,7,W2,10,10,"[10, 10, 10]"
+besu-qbft,10,W2,5,10,
+fabric-bft,4,W0,40,60,
+fabric-bft,7,W0,40,60,
+fabric-bft,10,W0,40,10,"[10, 40, 40]"
+fabric-bft,4,W1,30,40,
+fabric-bft,7,W1,30,40,
+fabric-bft,10,W1,20,40,"[10, 20, 30]"
+fabric-bft,4,W2,10,10,
+fabric-bft,7,W2,10,20,
+fabric-bft,10,W2,10,10,"[10, 10, 10]"
+fabric-raft,4,W0,60,60,
+fabric-raft,7,W0,60,60,
+fabric-raft,10,W0,60,60,
+fabric-raft,4,W1,40,60,
+fabric-raft,7,W1,40,60,
+fabric-raft,10,W1,40,40,
+fabric-raft,4,W2,20,20,
+fabric-raft,7,W2,10,20,
+fabric-raft,10,W2,10,20,

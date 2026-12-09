@@ -1,0 +1,4 @@
+arm,sum,count,share
+besu-qbft,6,90,0.06666666666666667
+fabric-bft,2,90,0.022222222222222223
+fabric-raft,0,90,0.0
