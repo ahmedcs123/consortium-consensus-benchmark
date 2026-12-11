@@ -66,9 +66,13 @@ const harnessFingerprint = () => Object.fromEntries([
 async function imageId(name) { const r = await sh('docker', ['image', 'inspect', name, '--format', '{{.Id}}']); return r.code === 0 ? r.out.trim() : null; }
 
 // ---------------- platform set-up ----------------
+// Review experiments (2026-12-10): an optional run.variant selects a separate network folder
+// (fabric: prebuilt/<consensus>-<n>-<variant>; besu: network/qbft-<n>-<variant>, generated with run.genArgs).
+// Without run.variant the folders are exactly those of the main experiment.
+const variantSuffix = (run) => (run.variant ? `-${run.variant}` : '');
 function netDirOf(run) {
-  if (run.platform === 'fabric') return join(ROOT, 'fabric', 'network', 'prebuilt', `${run.consensus}-${run.n}`);
-  return join(ROOT, 'besu', 'network', `qbft-${run.n}`);
+  if (run.platform === 'fabric') return join(ROOT, 'fabric', 'network', 'prebuilt', `${run.consensus}-${run.n}${variantSuffix(run)}`);
+  return join(ROOT, 'besu', 'network', `qbft-${run.n}${variantSuffix(run)}`);
 }
 
 async function upFabric(dir, rec) {
@@ -91,7 +95,8 @@ async function upBesu(dir, run, rec) {
   const besuDir = join(ROOT, 'besu');
   // Always (re)generate: idempotent when the genesis settings match (keys reused, compose rewritten with the
   // current CPU rule); an older-genesis folder is moved aside by the generator, never reused silently.
-  const g = await sh('node', ['scripts/gen-network.mjs', '--n', String(run.n)], { cwd: besuDir });
+  const genArgs = run.variant ? ['--out', `network/qbft-${run.n}${variantSuffix(run)}`, ...(run.genArgs || [])] : [];
+  const g = await sh('node', ['scripts/gen-network.mjs', '--n', String(run.n), ...genArgs], { cwd: besuDir });
   rec.steps.push({ name: 'gen-network', code: g.code, ms: g.ms });
   if (g.code !== 0 || !/written for/.test(g.out) && !DRY) throw new Error(`gen-network failed: ${(g.err || g.out).slice(-300)}`);
   const step = async (name, cmd, args, cwd, check) => {
@@ -103,7 +108,7 @@ async function upBesu(dir, run, rec) {
   await step('down', 'docker', ['compose', '--profile', 'spare', 'down', '-v'], dir);
   if (!DRY) rmSync(join(dir, 'anchor-contract.json'), { force: true });
   await step('up', 'docker', ['compose', 'up', '-d'], dir);
-  const ready = await step('check-network', 'node', ['scripts/check-network.mjs', '--net', `network/qbft-${run.n}`, '--timeout', '600'], besuDir, DRY ? null : /NETWORK OK/);
+  const ready = await step('check-network', 'node', ['scripts/check-network.mjs', '--net', `network/qbft-${run.n}${variantSuffix(run)}`, '--timeout', '600'], besuDir, DRY ? null : /NETWORK OK/);
   const m = /ready after ([\d.]+) s/.exec(ready.out); rec.besuReadyS = m ? Number(m[1]) : null;
   await step('deploy', 'docker', ['run', '--rm', '--network', 'ccb-besu', '-v', `${dir}:/net`, LOADGEN_IMAGE, 'deploy', '--net', '/net'], ROOT, DRY ? null : /DEPLOYED/);
   const meta = JSON.parse(readFileSync(join(dir, 'network.json'), 'utf8'));

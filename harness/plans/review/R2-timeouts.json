@@ -1,0 +1,388 @@
+{
+  "name": "R2-timeouts",
+  "note": "Review E2: failover with shorter timeouts, N = 7, W1, 10 runs per cell, randomised.",
+  "defaults": {
+    "warmup": 60,
+    "duration": 120,
+    "drain": 60,
+    "injectAfter": 30,
+    "partitionS": 60,
+    "seed": 1,
+    "autoRepeat": 2
+  },
+  "runs": [
+    {
+      "id": "r2-fabric-bft-7-tuned-W1-S2-k06",
+      "platform": "fabric",
+      "consensus": "bft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 21,
+      "seed": 6
+    },
+    {
+      "id": "r2-besu-qbft-7-rt5-W1-S1-k10",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "rt5",
+      "genArgs": [
+        "--request-timeout",
+        "5"
+      ],
+      "net": "W1",
+      "scenario": "S1",
+      "rate": 7,
+      "seed": 10
+    },
+    {
+      "id": "r2-besu-qbft-7-rt5-W1-S1-k09",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "rt5",
+      "genArgs": [
+        "--request-timeout",
+        "5"
+      ],
+      "net": "W1",
+      "scenario": "S1",
+      "rate": 7,
+      "seed": 9
+    },
+    {
+      "id": "r2-besu-qbft-7-rt5-W1-S1-k04",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "rt5",
+      "genArgs": [
+        "--request-timeout",
+        "5"
+      ],
+      "net": "W1",
+      "scenario": "S1",
+      "rate": 7,
+      "seed": 4
+    },
+    {
+      "id": "r2-fabric-raft-7-tuned-W1-S2-k05",
+      "platform": "fabric",
+      "consensus": "raft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 28,
+      "seed": 5
+    },
+    {
+      "id": "r2-fabric-bft-7-tuned-W1-S2-k03",
+      "platform": "fabric",
+      "consensus": "bft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 21,
+      "seed": 3
+    },
+    {
+      "id": "r2-fabric-bft-7-tuned-W1-S2-k02",
+      "platform": "fabric",
+      "consensus": "bft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 21,
+      "seed": 2
+    },
+    {
+      "id": "r2-fabric-raft-7-tuned-W1-S2-k07",
+      "platform": "fabric",
+      "consensus": "raft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 28,
+      "seed": 7
+    },
+    {
+      "id": "r2-besu-qbft-7-rt5-W1-S1-k03",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "rt5",
+      "genArgs": [
+        "--request-timeout",
+        "5"
+      ],
+      "net": "W1",
+      "scenario": "S1",
+      "rate": 7,
+      "seed": 3
+    },
+    {
+      "id": "r2-fabric-raft-7-tuned-W1-S2-k09",
+      "platform": "fabric",
+      "consensus": "raft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 28,
+      "seed": 9
+    },
+    {
+      "id": "r2-fabric-bft-7-tuned-W1-S2-k07",
+      "platform": "fabric",
+      "consensus": "bft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 21,
+      "seed": 7
+    },
+    {
+      "id": "r2-fabric-raft-7-tuned-W1-S2-k01",
+      "platform": "fabric",
+      "consensus": "raft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 28,
+      "seed": 1
+    },
+    {
+      "id": "r2-besu-qbft-7-rt5-W1-S1-k08",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "rt5",
+      "genArgs": [
+        "--request-timeout",
+        "5"
+      ],
+      "net": "W1",
+      "scenario": "S1",
+      "rate": 7,
+      "seed": 8
+    },
+    {
+      "id": "r2-besu-qbft-7-rt5-W1-S1-k02",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "rt5",
+      "genArgs": [
+        "--request-timeout",
+        "5"
+      ],
+      "net": "W1",
+      "scenario": "S1",
+      "rate": 7,
+      "seed": 2
+    },
+    {
+      "id": "r2-besu-qbft-7-rt5-W1-S1-k07",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "rt5",
+      "genArgs": [
+        "--request-timeout",
+        "5"
+      ],
+      "net": "W1",
+      "scenario": "S1",
+      "rate": 7,
+      "seed": 7
+    },
+    {
+      "id": "r2-fabric-bft-7-tuned-W1-S2-k10",
+      "platform": "fabric",
+      "consensus": "bft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 21,
+      "seed": 10
+    },
+    {
+      "id": "r2-besu-qbft-7-rt5-W1-S1-k05",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "rt5",
+      "genArgs": [
+        "--request-timeout",
+        "5"
+      ],
+      "net": "W1",
+      "scenario": "S1",
+      "rate": 7,
+      "seed": 5
+    },
+    {
+      "id": "r2-fabric-bft-7-tuned-W1-S2-k09",
+      "platform": "fabric",
+      "consensus": "bft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 21,
+      "seed": 9
+    },
+    {
+      "id": "r2-besu-qbft-7-rt5-W1-S1-k01",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "rt5",
+      "genArgs": [
+        "--request-timeout",
+        "5"
+      ],
+      "net": "W1",
+      "scenario": "S1",
+      "rate": 7,
+      "seed": 1
+    },
+    {
+      "id": "r2-fabric-bft-7-tuned-W1-S2-k05",
+      "platform": "fabric",
+      "consensus": "bft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 21,
+      "seed": 5
+    },
+    {
+      "id": "r2-fabric-bft-7-tuned-W1-S2-k08",
+      "platform": "fabric",
+      "consensus": "bft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 21,
+      "seed": 8
+    },
+    {
+      "id": "r2-besu-qbft-7-rt5-W1-S1-k06",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "rt5",
+      "genArgs": [
+        "--request-timeout",
+        "5"
+      ],
+      "net": "W1",
+      "scenario": "S1",
+      "rate": 7,
+      "seed": 6
+    },
+    {
+      "id": "r2-fabric-raft-7-tuned-W1-S2-k06",
+      "platform": "fabric",
+      "consensus": "raft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 28,
+      "seed": 6
+    },
+    {
+      "id": "r2-fabric-bft-7-tuned-W1-S2-k01",
+      "platform": "fabric",
+      "consensus": "bft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 21,
+      "seed": 1
+    },
+    {
+      "id": "r2-fabric-raft-7-tuned-W1-S2-k03",
+      "platform": "fabric",
+      "consensus": "raft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 28,
+      "seed": 3
+    },
+    {
+      "id": "r2-fabric-bft-7-tuned-W1-S2-k04",
+      "platform": "fabric",
+      "consensus": "bft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 21,
+      "seed": 4
+    },
+    {
+      "id": "r2-fabric-raft-7-tuned-W1-S2-k04",
+      "platform": "fabric",
+      "consensus": "raft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 28,
+      "seed": 4
+    },
+    {
+      "id": "r2-fabric-raft-7-tuned-W1-S2-k08",
+      "platform": "fabric",
+      "consensus": "raft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 28,
+      "seed": 8
+    },
+    {
+      "id": "r2-fabric-raft-7-tuned-W1-S2-k10",
+      "platform": "fabric",
+      "consensus": "raft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 28,
+      "seed": 10
+    },
+    {
+      "id": "r2-fabric-raft-7-tuned-W1-S2-k02",
+      "platform": "fabric",
+      "consensus": "raft",
+      "n": 7,
+      "variant": "tuned",
+      "net": "W1",
+      "scenario": "S2",
+      "rate": 28,
+      "seed": 2
+    }
+  ],
+  "generated": "2026-12-10T08:37:23.921Z",
+  "generator": "harness/scripts/plan-review.mjs",
+  "seed": 20261210
+}

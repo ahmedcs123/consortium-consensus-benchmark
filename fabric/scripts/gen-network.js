@@ -24,6 +24,10 @@ const N = parseInt(arg('n', '4'), 10);
 const CPUS = arg('cpus', '0.5'); // CPU rule (2026-11-30): 0.5 per container; total B(N) = 0.5 x (N + 3), Besu gets the same total
 const MEM = arg('mem', '1g');
 const BATCH_TIMEOUT = arg('batch-timeout', '1s');
+// Review experiment E2 (2026-12-10): optional consensus timeouts; defaults = the values of the main experiment.
+const BFT_COMPLAIN = arg('bft-complain-timeout', '20s');
+const BFT_VIEWCHANGE = arg('bft-viewchange-timeout', '20s');
+const RAFT_ELECTION_TICK = arg('raft-election-tick', '10');
 const FABRIC_DIR = path.resolve(__dirname, '..');
 const OUT = path.resolve(arg('out', path.join(FABRIC_DIR, 'network', 'generated')));
 // relative path from the output folder to a repo folder (real paths, so symlinked folders cannot break it)
@@ -40,10 +44,11 @@ const orderers = Array.from({ length: N }, (_, i) => ({
   host: `orderer${i + 1}.${ORD_DOMAIN}`,
   short: `orderer${i + 1}`,
 }));
-const peerOrgs = [
-  { name: 'Uni1', msp: 'Uni1MSP', domain: 'uni1.edu' },
-  { name: 'Uni2', msp: 'Uni2MSP', domain: 'uni2.edu' },
-];
+// Review experiment R4 (2026-12-10): optional --peer-orgs K gives one peer organisation (one peer) per member,
+// Uni1..UniK. Default 2 = the two fixed universities of the main experiment (output unchanged).
+const PEER_ORGS = parseInt(arg('peer-orgs', '2'), 10);
+if (!(PEER_ORGS >= 1)) throw new Error('--peer-orgs must be >= 1');
+const peerOrgs = Array.from({ length: PEER_ORGS }, (_, i) => ({ name: `Uni${i + 1}`, msp: `Uni${i + 1}MSP`, domain: `uni${i + 1}.edu` }));
 
 fs.mkdirSync(OUT, { recursive: true });
 fs.mkdirSync(path.join(OUT, 'shared'), { recursive: true });
@@ -109,10 +114,10 @@ ${orderers
     RequestBatchMaxCount: 500
     RequestBatchMaxInterval: ${BATCH_TIMEOUT}
     RequestForwardTimeout: 2s
-    RequestComplainTimeout: 20s
+    RequestComplainTimeout: ${BFT_COMPLAIN}
     RequestAutoRemoveTimeout: 3m0s
     ViewChangeResendInterval: 5s
-    ViewChangeTimeout: 20s
+    ViewChangeTimeout: ${BFT_VIEWCHANGE}
     LeaderHeartbeatTimeout: 1m0s
     LeaderHeartbeatCount: 10
     CollectTimeout: 1s
@@ -134,7 +139,7 @@ ${orderers
   .join('\n')}
     Options:
       TickInterval: 500ms
-      ElectionTick: 10
+      ElectionTick: ${RAFT_ELECTION_TICK}
       HeartbeatTick: 1
       MaxInflightBlocks: 5
       SnapshotIntervalSize: 16 MB`;

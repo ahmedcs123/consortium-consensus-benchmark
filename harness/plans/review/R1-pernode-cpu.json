@@ -1,0 +1,496 @@
+{
+  "name": "R1-pernode-cpu",
+  "note": "Review E1: QBFT capacity with a fixed 0.65 core per validator, N = 4 and 7, W0, 3 sweeps each; cell order randomised, rates ascending.",
+  "defaults": {
+    "warmup": 60,
+    "duration": 90,
+    "drain": 30,
+    "seed": 1,
+    "autoRepeat": 2
+  },
+  "runs": [
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s2-r5",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 5,
+      "seed": 2,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s2"
+    },
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s2-r10",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 10,
+      "seed": 2,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s2"
+    },
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s2-r20",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 20,
+      "seed": 2,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s2"
+    },
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s2-r30",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 30,
+      "seed": 2,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s2"
+    },
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s2-r40",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 40,
+      "seed": 2,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s2"
+    },
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s3-r5",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 5,
+      "seed": 3,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s3"
+    },
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s3-r10",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 10,
+      "seed": 3,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s3"
+    },
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s3-r20",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 20,
+      "seed": 3,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s3"
+    },
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s3-r30",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 30,
+      "seed": 3,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s3"
+    },
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s3-r40",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 40,
+      "seed": 3,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s3"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s3-r5",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 5,
+      "seed": 3,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s3"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s3-r10",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 10,
+      "seed": 3,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s3"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s3-r20",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 20,
+      "seed": 3,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s3"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s3-r30",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 30,
+      "seed": 3,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s3"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s3-r40",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 40,
+      "seed": 3,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s3"
+    },
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s1-r5",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 5,
+      "seed": 1,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s1"
+    },
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s1-r10",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 10,
+      "seed": 1,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s1"
+    },
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s1-r20",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 20,
+      "seed": 1,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s1"
+    },
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s1-r30",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 30,
+      "seed": 1,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s1"
+    },
+    {
+      "id": "r1-besu-qbft-4-pn065-W0-s1-r40",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 4,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 40,
+      "seed": 1,
+      "sweepGroup": "besu-qbft-4-pn065-W0-s1"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s1-r5",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 5,
+      "seed": 1,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s1"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s1-r10",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 10,
+      "seed": 1,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s1"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s1-r20",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 20,
+      "seed": 1,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s1"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s1-r30",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 30,
+      "seed": 1,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s1"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s1-r40",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 40,
+      "seed": 1,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s1"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s2-r5",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 5,
+      "seed": 2,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s2"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s2-r10",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 10,
+      "seed": 2,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s2"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s2-r20",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 20,
+      "seed": 2,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s2"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s2-r30",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 30,
+      "seed": 2,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s2"
+    },
+    {
+      "id": "r1-besu-qbft-7-pn065-W0-s2-r40",
+      "platform": "besu",
+      "consensus": "qbft",
+      "n": 7,
+      "variant": "pn065",
+      "genArgs": [
+        "--cpus",
+        "0.65"
+      ],
+      "net": "W0",
+      "scenario": "S0",
+      "rate": 40,
+      "seed": 2,
+      "sweepGroup": "besu-qbft-7-pn065-W0-s2"
+    }
+  ],
+  "generated": "2026-12-10T08:37:23.883Z",
+  "generator": "harness/scripts/plan-review.mjs",
+  "seed": 20261210
+}

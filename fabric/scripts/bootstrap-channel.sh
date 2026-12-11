@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Step 3 (runs in the "tools" container = fabric-peer image, on the ccb-fabric docker network,
 # after the orderers have been joined by osn-join.js):
-#   1. joins both peers to the channel
+#   1. joins all peers to the channel
 #   2. installs / approves / commits the credential-anchoring chaincode (chaincode-as-a-service)
 #   3. writes the package ID to shared/ccid so the anchorcc container starts its server
 #   4. smoke test: anchors one credential and reads it back
@@ -41,7 +41,7 @@ wait_for() { # $1 = description, rest = command
   echo "TIMEOUT waiting for $desc" >&2; return 1
 }
 
-use_org() { # $1 = peer index (0 or 1)
+use_org() { # $1 = peer index (0 .. number of peer orgs - 1)
   local host=${PEER_HOSTS[$1]} msp=${PEER_MSPS[$1]} domain=${PEER_DOMAINS[$1]}
   export CORE_PEER_TLS_ENABLED=true
   export CORE_PEER_LOCALMSPID=$msp
@@ -52,7 +52,7 @@ use_org() { # $1 = peer index (0 or 1)
 }
 
 echo "== 1. join peers to channel $CHANNEL"
-for i in 0 1; do
+for i in "${!PEER_HOSTS[@]}"; do
   use_org $i
   wait_for "peer $PEER_HOST" peer channel list
   peer channel join -b genesis.block >/tmp/join.log 2>&1 \
@@ -69,7 +69,7 @@ printf '{"type":"ccaas","label":"%s"}\n' "$CC_LABEL" > $PKG/metadata.json
 CCID=$(peer lifecycle chaincode calculatepackageid "$NET/shared/anchor.tar.gz")
 echo "  package id: $CCID"
 
-for i in 0 1; do
+for i in "${!PEER_HOSTS[@]}"; do
   use_org $i
   peer lifecycle chaincode install "$NET/shared/anchor.tar.gz" >/tmp/inst.log 2>&1 \
     || grep -q "already successfully installed" /tmp/inst.log || { cat /tmp/inst.log; exit 1; }
@@ -77,7 +77,7 @@ for i in 0 1; do
 done
 
 ORD_FLAGS=(-o "${ORDERERS[0]}:7050" --ordererTLSHostnameOverride "${ORDERERS[0]}" --tls --cafile "$ORD_TLSCA")
-for i in 0 1; do
+for i in "${!PEER_HOSTS[@]}"; do
   use_org $i
   run peer lifecycle chaincode approveformyorg "${ORD_FLAGS[@]}" --channelID "$CHANNEL" --name anchor \
     --version 1.0 --package-id "$CCID" --sequence 1 --waitForEvent
@@ -85,7 +85,7 @@ for i in 0 1; do
 done
 
 PEER_FLAGS=()
-for i in 0 1; do
+for i in "${!PEER_HOSTS[@]}"; do
   use_org $i
   PEER_FLAGS+=(--peerAddresses "$CORE_PEER_ADDRESS" --tlsRootCertFiles "$CORE_PEER_TLS_ROOTCERT_FILE")
 done
@@ -93,9 +93,9 @@ use_org 0
 ready() {
   local out; out=$(peer lifecycle chaincode checkcommitreadiness --channelID "$CHANNEL" --name anchor \
     --version 1.0 --sequence 1 2>/dev/null) || return 1
-  echo "$out" | grep -q "${PEER_MSPS[0]}: true" && echo "$out" | grep -q "${PEER_MSPS[1]}: true"
+  local m; for m in "${PEER_MSPS[@]}"; do echo "$out" | grep -q "$m: true" || return 1; done
 }
-wait_for "approvals from both orgs" ready
+wait_for "approvals from all orgs" ready
 run peer lifecycle chaincode commit "${ORD_FLAGS[@]}" --channelID "$CHANNEL" --name anchor --version 1.0 \
   --sequence 1 "${PEER_FLAGS[@]}" --waitForEvent
 echo "  committed"

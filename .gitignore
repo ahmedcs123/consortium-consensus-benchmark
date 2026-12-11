@@ -9,3 +9,4 @@ results/raw/
 *.tgz
 fabric/network/prebuilt/*/crypto/
 fabric/network/prebuilt/*/genesis.block
+_to_delete/

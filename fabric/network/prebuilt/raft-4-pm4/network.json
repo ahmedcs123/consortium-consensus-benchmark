@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-12-10T18:16:56.780Z",
+  "fabricVersion": "3.1.4",
+  "consensus": "raft",
+  "n": 4,
+  "faultTolerance": 1,
+  "cpusPerNode": "0.5",
+  "memPerNode": "1g",
+  "batchTimeout": "1s",
+  "channel": "anchorch",
+  "ordererDomain": "orderer.edu",
+  "orderers": [
+    "orderer1.orderer.edu",
+    "orderer2.orderer.edu",
+    "orderer3.orderer.edu",
+    "orderer4.orderer.edu"
+  ],
+  "peers": [
+    {
+      "host": "peer0.uni1.edu",
+      "msp": "Uni1MSP",
+      "domain": "uni1.edu"
+    },
+    {
+      "host": "peer0.uni2.edu",
+      "msp": "Uni2MSP",
+      "domain": "uni2.edu"
+    },
+    {
+      "host": "peer0.uni3.edu",
+      "msp": "Uni3MSP",
+      "domain": "uni3.edu"
+    },
+    {
+      "host": "peer0.uni4.edu",
+      "msp": "Uni4MSP",
+      "domain": "uni4.edu"
+    }
+  ]
+}

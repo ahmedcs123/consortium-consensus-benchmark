@@ -10,3 +10,9 @@ Decisions taken before v1.0 (during the pilots) are recorded in docs/RUN_LOG.md 
 | 2026-12-08 | D3: pre-fault health gate for phase 4 (W2) = 2 x the cell's median S0 p50 from phase 1b (fabric-bft-4-W2: 7171 ms, fabric-bft-7-W2: 7215 ms) instead of the fixed 3000 ms. Runs already executed with the 3000 ms gate are re-evaluated with the new gate in the analysis; the extra -rep1/-rep2 records they triggered are kept and reported, the analysis uses the original record when it passes the D3 gate. | Under W2 a healthy SmartBFT network has a median latency of ~3.6 s (phase 1b), so the fixed 3000 ms gate (about 2 x the W1 baseline, where it was calibrated) marked every phase-4 run as unhealthy and triggered 2 repeats each (14 runs x 3). The fixed value was chosen for W1 and did not anticipate W2; the relative gate keeps the same ratio (2 x healthy baseline). | Phase 4 only (runs 1-14 re-evaluated; 15-60 run with D3). |
 
 Already stated in v1.0 (not deviations): the S4 spare node adds one node's CPU quota on top of B(N); pilots excluded.
+
+## Added after data collection
+
+| Date | Change | Reason | Affected |
+|---|---|---|---|
+| 2026-12-09 | D4: the raw per-transaction logs, run records and resource samples (`results/raw`, about 290 MB) are not archived publicly; they are available from the corresponding author on reasonable request. The per-run summary records of all runs (`results/analysis/2026-12-09/tables/runs_all.csv`), all derived tables and the analysis notebook are public. | Decision of the PI at the time of archiving (size of the raw logs). Analyses are unchanged. | Data availability only; no analysis or result affected. |

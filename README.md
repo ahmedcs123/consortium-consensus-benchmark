@@ -62,3 +62,9 @@ fabric/
 harness/_reused_from_05/        copies (not moves) of the validated harness from the exam study
 docs/RUN_LOG.md                 every smoke / pilot / measured run
 ```
+
+## Archive and data availability
+
+- Code, plans, pre-registration and analysis (this repository, release v1.0): https://doi.org/10.5281/zenodo.25007138
+- Per-run summaries of all 940 runs and every derived table: `results/analysis/2026-12-09/`
+- Raw per-transaction logs and resource samples (`results/raw`, ~290 MB) are not included; they are available from the corresponding author on reasonable request (see `docs/DEVIATIONS.md`, D4).
